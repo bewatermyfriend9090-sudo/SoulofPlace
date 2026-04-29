@@ -1,0 +1,19 @@
+# 排除这些文件夹
+data/
+output/
+output_1/
+output_2/
+output_3/
+
+# 排除 Python 缓存
+__pycache__/
+*.pyc
+
+# 排除 IDE 配置
+.idea/
+
+# 排除日志文件
+log.txt
+
+# 排除 JSONL 数据文件（如果不想上传）
+*.jsonl
